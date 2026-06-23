@@ -1,6 +1,6 @@
 
 
-""" This file has created just testing purpose go to ./system_ui/ui.py to run the system """
+""" This file has created just for testing purpose go to ./system_ui/ui.py to run the system """
 
 
 
